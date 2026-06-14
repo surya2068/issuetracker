@@ -1,0 +1,32 @@
+# React
+node_modules/
+dist/
+.env.local
+
+# Spring Boot
+spring-backend/target/
+spring-backend/.settings/
+spring-backend/.classpath
+spring-backend/.project
+spring-backend/.factorypath
+
+# Node.js
+node-backend/node_modules/
+
+# Python
+api-gateway/__pycache__/
+api-gateway/*.pyc
+*.pyc
+__pycache__/
+
+# Environment files (keep .env templates but not secrets)
+# .env
+
+# IDE
+.idea/
+*.iml
+.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
